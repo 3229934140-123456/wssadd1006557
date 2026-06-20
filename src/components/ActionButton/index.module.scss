@@ -1,0 +1,89 @@
+@use '@/styles/variables.scss' as *;
+
+.button {
+  @include button-reset;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $radius-button;
+  font-weight: $font-weight-medium;
+  transition: all $transition-base;
+  white-space: nowrap;
+  
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.small {
+  height: $button-height-sm;
+  padding: 0 $spacing-md;
+  font-size: $font-size-sm;
+}
+
+.medium {
+  height: $button-height-md;
+  padding: 0 $spacing-lg;
+  font-size: $font-size-md;
+}
+
+.large {
+  height: $button-height-lg;
+  padding: 0 $spacing-xl;
+  font-size: $font-size-md;
+  width: 100%;
+}
+
+.primary {
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.success {
+  background: $color-success;
+  color: $color-text-white;
+}
+
+.warning {
+  background: $color-warning;
+  color: $color-text-white;
+}
+
+.danger {
+  background: $color-error;
+  color: $color-text-white;
+}
+
+.default {
+  background: $color-bg-page;
+  color: $color-text-secondary;
+  border: 1rpx solid $color-border;
+}
+
+.outline {
+  background: transparent;
+  color: $color-primary;
+  border: 1rpx solid $color-primary;
+}
+
+.ghost {
+  background: $color-bg-tag;
+  color: $color-primary;
+}
+
+.disabled {
+  background: $color-text-disabled !important;
+  color: $color-text-white !important;
+  border: none !important;
+  opacity: 0.6;
+}
+
+.icon {
+  margin-right: 8rpx;
+  font-size: 28rpx;
+}
+
+.block {
+  width: 100%;
+}

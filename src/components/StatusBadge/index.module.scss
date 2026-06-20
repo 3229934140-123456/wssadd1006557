@@ -1,0 +1,53 @@
+@use '@/styles/variables.scss' as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-xs;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+.pending {
+  background: rgba(255, 152, 0, 0.1);
+  color: $color-warning;
+}
+
+.approved {
+  background: rgba(76, 175, 80, 0.1);
+  color: $color-success;
+}
+
+.partial {
+  background: rgba(33, 150, 243, 0.1);
+  color: #2196F3;
+}
+
+.suspended {
+  background: rgba(158, 158, 158, 0.1);
+  color: $color-suspended;
+}
+
+.urgent {
+  background: rgba(244, 67, 54, 0.1);
+  color: $color-error;
+}
+
+.normal {
+  background: rgba(30, 136, 229, 0.1);
+  color: $color-primary;
+}
+
+.onTrack {
+  background: rgba(76, 175, 80, 0.1);
+  color: $color-success;
+}
+
+.delayed {
+  background: rgba(255, 152, 0, 0.1);
+  color: $color-warning;
+}
